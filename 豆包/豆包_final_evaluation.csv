@@ -1,0 +1,9 @@
+Metric,Score-Origin,Score-Percentage,Accuracy
+Overall,3.3375,58.4375,0.09375
+Temporal,3.8499999999999996,71.24999999999999,0.125
+Causal,4.53125,88.28125,0.1875
+Spatial,4.05,76.25,0.0625
+Logical,0.91875,0.0,0.0
+Overall_Reasoning,3.28125,57.03125,-1.0
+Overall_ApprConsistency,3.15625,53.90625,-1.0
+Overall_VisualPlausibility,4.5625,89.0625,-1.0

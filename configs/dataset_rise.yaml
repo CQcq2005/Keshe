@@ -1,0 +1,6 @@
+data_json: RISEBench-main/RISEBench-main/data/data_total.json
+input_dir: RISEBench-main/RISEBench-main/data
+outputs_root: outputs
+subset:
+  enabled: false
+  indices: []

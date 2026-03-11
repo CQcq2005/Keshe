@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RISEBench 评估报告 - 质谱清言</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        .container { max-width: 1200px; margin: 0 auto; }
+        h1 { 
+            text-align: center; 
+            color: #2c3e50; 
+            margin-bottom: 10px;
+            font-size: 2em;
+        }
+        .subtitle {
+            text-align: center;
+            color: #7f8c8d;
+            margin-bottom: 30px;
+        }
+        .card {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .card h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+        .metric-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .metric-box.secondary {
+            background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+        }
+        .metric-box.tertiary {
+            background: linear-gradient(135deg, #fc4a1a 0%, #f7b733 100%);
+        }
+        .metric-value {
+            font-size: 2em;
+            font-weight: bold;
+        }
+        .metric-label {
+            font-size: 0.9em;
+            opacity: 0.9;
+        }
+        .metric-percent {
+            font-size: 0.85em;
+            opacity: 0.8;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background: #3498db;
+            color: white;
+        }
+        tr:hover {
+            background: #f5f5f5;
+        }
+        .score-bar {
+            height: 20px;
+            background: #e0e0e0;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        .score-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            border-radius: 10px;
+        }
+        .footer {
+            text-align: center;
+            color: #7f8c8d;
+            margin-top: 30px;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📊 RISEBench 评估报告</h1>
+        <p class="subtitle">模型: 质谱清言 | 生成时间: 2025-12-27 00:29:57 | 样本数: 64</p>
+        
+        <!-- 总体指标 -->
+        <div class="card">
+            <h2>🎯 总体评估指标</h2>
+            <div class="metrics-grid">
+                <div class="metric-box">
+                    <div class="metric-value">2.53</div>
+                    <div class="metric-label">Overall</div>
+                    <div class="metric-percent">38.4%</div>
+                </div>
+                <div class="metric-box">
+                    <div class="metric-value">4.58</div>
+                    <div class="metric-label">Temporal</div>
+                    <div class="metric-percent">89.4%</div>
+                </div>
+                <div class="metric-box">
+                    <div class="metric-value">4.41</div>
+                    <div class="metric-label">Causal</div>
+                    <div class="metric-percent">85.3%</div>
+                </div>
+                <div class="metric-box">
+                    <div class="metric-value">4.37</div>
+                    <div class="metric-label">Spatial</div>
+                    <div class="metric-percent">84.2%</div>
+                </div>
+                <div class="metric-box">
+                    <div class="metric-value">0.62</div>
+                    <div class="metric-label">Logical</div>
+                    <div class="metric-percent">0.0%</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 基础维度 -->
+        <div class="card">
+            <h2>📈 基础评估维度</h2>
+            <div class="metrics-grid">
+                <div class="metric-box secondary">
+                    <div class="metric-value">2.38</div>
+                    <div class="metric-label">Instruction Reasoning</div>
+                    <div class="metric-percent">34.4%</div>
+                </div>
+                <div class="metric-box secondary">
+                    <div class="metric-value">3.55</div>
+                    <div class="metric-label">Appearance Consistency</div>
+                    <div class="metric-percent">63.7%</div>
+                </div>
+                <div class="metric-box secondary">
+                    <div class="metric-value">4.46</div>
+                    <div class="metric-label">Visual Plausibility</div>
+                    <div class="metric-percent">86.5%</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 分类别详情 -->
+        <div class="card">
+            <h2>📋 分类别统计</h2>
+            <table>
+                <tr>
+                    <th>类别</th>
+                    <th>样本数</th>
+                    <th>平均分</th>
+                    <th>Reasoning</th>
+                    <th>Consistency</th>
+                    <th>Quality</th>
+                    <th>分数分布</th>
+                </tr>
+                <tr>
+                    <td>Temporal (时序推理)</td>
+                    <td>16</td>
+                    <td>4.58</td>
+                    <td>4.25</td>
+                    <td>4.50</td>
+                    <td>4.31</td>
+                    <td>
+                        <div class="score-bar">
+                            <div class="score-fill" style="width: 91.5%"></div>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Causal (因果推理)</td>
+                    <td>16</td>
+                    <td>4.41</td>
+                    <td>4.00</td>
+                    <td>5.00</td>
+                    <td>4.31</td>
+                    <td>
+                        <div class="score-bar">
+                            <div class="score-fill" style="width: 88.22222222222223%"></div>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Spatial (空间推理)</td>
+                    <td>16</td>
+                    <td>4.37</td>
+                    <td>4.33</td>
+                    <td>4.31</td>
+                    <td>4.75</td>
+                    <td>
+                        <div class="score-bar">
+                            <div class="score-fill" style="width: 87.33333333333334%"></div>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Logical (逻辑推理)</td>
+                    <td>16</td>
+                    <td>0.62</td>
+                    <td>0.62</td>
+                    <td>0.38</td>
+                    <td>nan</td>
+                    <td>
+                        <div class="score-bar">
+                            <div class="score-fill" style="width: 12.5%"></div>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        
+        <div class="footer">
+            <p>RISEBench - Reasoning-based Image Synthesis Evaluation Benchmark</p>
+            <p>Powered by 通义千问 (Qwen-VL-Max)</p>
+        </div>
+    </div>
+</body>
+</html>

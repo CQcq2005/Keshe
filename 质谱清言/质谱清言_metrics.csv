@@ -1,0 +1,13 @@
+index,category,PSNR,SSIM
+logical_reasoning_1,logical_reasoning,6.44886766352199,0.5338680115115763
+logical_reasoning_3,logical_reasoning,4.20443981286096,0.49622374357651955
+logical_reasoning_4,logical_reasoning,19.339711327064492,0.8646439437610544
+logical_reasoning_6,logical_reasoning,13.930026666434024,0.8600573143900178
+logical_reasoning_8,logical_reasoning,8.79377762546531,0.6432223752757595
+logical_reasoning_9,logical_reasoning,11.082312868222854,0.6726835952692651
+logical_reasoning_10,logical_reasoning,7.414224048150128,0.6862248459877983
+logical_reasoning_11,logical_reasoning,11.091052473201506,0.7021704833034446
+logical_reasoning_13,logical_reasoning,10.851511603438242,0.48457237568142036
+logical_reasoning_14,logical_reasoning,6.571610204465141,0.4724615482908881
+logical_reasoning_15,logical_reasoning,17.079638421798663,0.7337279478437244
+logical_reasoning_16,logical_reasoning,7.1174022421956575,0.41389063255082154
